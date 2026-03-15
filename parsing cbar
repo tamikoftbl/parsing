@@ -1,0 +1,5 @@
+import requests
+
+response = requests.get("https://www.cbar.az/currencies.xml")
+
+print(response.text[:500])
